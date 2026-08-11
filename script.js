@@ -39,7 +39,7 @@ const questions = {
         correctAnswer: "Kylian Mbappé"    
     },
     {
-        question: "Which club won the 2025/26 Premier League League?",
+        question: "Which club won the 2025/26 Premier League?",
         answers: [
             "Liverpool",
             "Manchester City",
